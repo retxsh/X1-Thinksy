@@ -1,4 +1,4 @@
-# THINKSY — PHASE 6: TESTING, AI EVALUATION, VALIDATION & QUALITY ASSURANCE
+# Thinksy – Phase 6: Testing, AI Evaluation, Validation & Quality Assurance
 ## Why This Phase Exists
 
 Software that compiles is not necessarily software that works. An API returning a successful status does not prove that the correct state was persisted. A challenge producing an output does not prove that its hidden rule is correct. A completed user journey does not prove that the journey is understandable, accessible or safe.
